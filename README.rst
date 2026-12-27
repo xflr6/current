@@ -76,7 +76,7 @@ License
 Changelog
 ---------
 
-Version 0.5.1 (in development): Drop Python 3.10 support; tag Python 3.15 support.
+Version 0.5.1: Drop Python 3.10 support; tag Python 3.15 support.
 
 Version 0.5: Drop Python 3.7, 3.8, and 3.9 support; tag Python 3.11, 3.12, 3.13, and 3.14 support. Switch to pyproject.toml and mark package as py.typed (PEP 561 compliant).
 
